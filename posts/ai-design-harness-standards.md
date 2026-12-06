@@ -1,6 +1,6 @@
-# AI 时代的设计标准与 Design Harness：从隔离变量到对抗熵增
+# 当 AI 秒出高保真，我们该如何重构设计标准？
 
-> 2026-12-06 · Design Engineering · AI Workflow  
+> 2026-12-06 · Design Harness · 交互审查  
 > 交互式网页版（含可点击架构图）：[在线阅读 (GitHub Pages)](https://goderbug.github.io/saysomething/ai-design-harness-standards.html) ｜ React 架构图组件：[DesignHarnessDiagram.tsx](../DesignHarnessDiagram.tsx)
 
 ---
