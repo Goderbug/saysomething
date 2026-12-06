@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 436" width="840" height="436" role="img" aria-label="AI Design Harness 核心闭环架构图">
+  <defs>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Segoe UI", sans-serif; }
+    </style>
+    <marker id="arr-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#78716c" />
+    </marker>
+    <marker id="arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#b84a27" />
+    </marker>
+    <marker id="arr-sage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#2e6b52" />
+    </marker>
+  </defs>
+
+  <!-- Canvas Background (works cleanly on both GitHub Light & Dark modes) -->
+  <rect x="0.5" y="0.5" width="839" height="435" rx="14" fill="#faf9f6" stroke="#e5e0d5" stroke-width="1" />
+
+  <!-- Header -->
+  <text x="28" y="34" font-size="14" font-weight="700" fill="#1c1917">AI Design Harness 核心闭环</text>
+  <text x="812" y="34" text-anchor="end" font-size="12" fill="#78716c">变量隔离 · 动态审查 · 持续熵减</text>
+  <line x1="28" y1="48" x2="812" y2="48" stroke="#e7e2d8" stroke-width="1" />
+
+  <!-- Top Band Labels -->
+  <rect x="28" y="64" width="566" height="26" rx="6" fill="#f2efe9" stroke="#ddd7cb" stroke-width="1" stroke-dasharray="4 3" />
+  <text x="311" y="81" text-anchor="middle" font-size="12" font-weight="600" fill="#57534e">0 → 75 分：AI + Harness 自动化熵减与保底</text>
+
+  <rect x="614" y="64" width="198" height="26" rx="6" fill="#f9ebe5" stroke="#d98a6c" stroke-width="1" />
+  <text x="713" y="81" text-anchor="middle" font-size="12" font-weight="600" fill="#b84a27">75 → 90+ 分：人类审美裁决</text>
+
+  <!-- Main Stage Cards (y=104, h=126) -->
+  <!-- Stage 1 -->
+  <g>
+    <rect x="28" y="104" width="172" height="126" rx="10" fill="#ffffff" stroke="#dfd9ce" stroke-width="1.2" />
+    <rect x="28" y="104" width="172" height="4" rx="2" fill="#2f5278" />
+    <text x="42" y="130" font-size="13.5" font-weight="700" fill="#1c1917">01 结构探索</text>
+    <text x="42" y="154" font-size="12" fill="#57534e">可交互灰模 + 真实数据</text>
+    <text x="42" y="174" font-size="12" fill="#57534e">只评信息层级与路径</text>
+    <text x="42" y="194" font-size="12" fill="#57534e">拒绝过早精装干扰</text>
+    <text x="42" y="218" font-size="11.5" font-weight="600" fill="#2f5278">隔离变量 · 信息架构</text>
+  </g>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="200" y1="167" x2="221" y2="167" stroke="#78716c" stroke-width="1.5" marker-end="url(#arr-gray)" />
+
+  <!-- Stage 2 -->
+  <g>
+    <rect x="225" y="104" width="172" height="126" rx="10" fill="#ffffff" stroke="#dfd9ce" stroke-width="1.2" />
+    <rect x="225" y="104" width="172" height="4" rx="2" fill="#996515" />
+    <text x="239" y="130" font-size="13.5" font-weight="700" fill="#1c1917">02 视觉定调</text>
+    <text x="239" y="154" font-size="12" fill="#57534e">关键屏与风格切片</text>
+    <text x="239" y="174" font-size="12" fill="#57534e">只评气质、排版与留白</text>
+    <text x="239" y="194" font-size="12" fill="#57534e">消除 AI 模板味</text>
+    <text x="239" y="218" font-size="11.5" font-weight="600" fill="#996515">隔离变量 · 视觉基调</text>
+  </g>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="397" y1="167" x2="418" y2="167" stroke="#78716c" stroke-width="1.5" marker-end="url(#arr-gray)" />
+
+  <!-- Stage 3 -->
+  <g>
+    <rect x="422" y="104" width="172" height="126" rx="10" fill="#ffffff" stroke="#dfd9ce" stroke-width="1.2" />
+    <rect x="422" y="104" width="172" height="4" rx="2" fill="#2e6b52" />
+    <text x="436" y="130" font-size="13.5" font-weight="700" fill="#1c1917">03 系统交付</text>
+    <text x="436" y="154" font-size="12" fill="#57534e">Tokens + 组件白名单</text>
+    <text x="436" y="174" font-size="12" fill="#57534e">组合规则与反模式</text>
+    <text x="436" y="194" font-size="12" fill="#57534e">受控定制逃生舱</text>
+    <text x="436" y="218" font-size="11.5" font-weight="600" fill="#2e6b52">三层约束 · 工程落地</text>
+  </g>
+
+  <!-- Arrow 3 -> 4 -->
+  <line x1="594" y1="167" x2="610" y2="167" stroke="#b84a27" stroke-width="1.8" marker-end="url(#arr-accent)" />
+
+  <!-- Stage 4 -->
+  <g>
+    <rect x="614" y="104" width="198" height="126" rx="10" fill="#ffffff" stroke="#b84a27" stroke-width="1.6" />
+    <rect x="614" y="104" width="198" height="4" rx="2" fill="#b84a27" />
+    <text x="628" y="130" font-size="13.5" font-weight="700" fill="#1c1917">04 人类视觉裁决</text>
+    <text x="628" y="154" font-size="12" fill="#57534e">隔离变量后聚焦评审</text>
+    <text x="628" y="174" font-size="12" fill="#57534e">直觉把控节奏与张力</text>
+    <text x="628" y="194" font-size="12" fill="#57534e">突破组件库审美上限</text>
+    <text x="628" y="218" font-size="11.5" font-weight="600" fill="#b84a27">高杠杆 · 90+ 锚点输出</text>
+  </g>
+
+  <!-- Middle Connectors (y=230..286) -->
+  <!-- Bus for S1/S2/S3 -> Critic -->
+  <path d="M 114 230 L 114 252 L 465 252 L 465 230" fill="none" stroke="#c8c1b4" stroke-width="1.2" stroke-dasharray="4 3" />
+  <line x1="311" y1="230" x2="311" y2="252" stroke="#c8c1b4" stroke-width="1.2" stroke-dasharray="4 3" />
+  <line x1="216" y1="252" x2="216" y2="282" stroke="#78716c" stroke-width="1.5" marker-start="url(#arr-gray)" marker-end="url(#arr-gray)" />
+  <rect x="150" y="256" width="132" height="20" rx="4" fill="#faf9f6" />
+  <text x="216" y="270" text-anchor="middle" font-size="11.5" fill="#57534e">动态交互校验与反馈</text>
+
+  <!-- Contract -> S3 Regression Arrow -->
+  <line x1="538" y1="286" x2="538" y2="234" stroke="#2e6b52" stroke-width="1.6" marker-end="url(#arr-sage)" />
+  <rect x="484" y="249" width="108" height="20" rx="4" fill="#faf9f6" />
+  <text x="538" y="263" text-anchor="middle" font-size="11.5" font-weight="600" fill="#2e6b52">迭代回归门禁</text>
+
+  <!-- S4 -> Contract Anchor Arrow -->
+  <line x1="713" y1="230" x2="713" y2="282" stroke="#b84a27" stroke-width="1.6" marker-end="url(#arr-accent)" />
+  <rect x="659" y="249" width="108" height="20" rx="4" fill="#faf9f6" />
+  <text x="713" y="263" text-anchor="middle" font-size="11.5" font-weight="600" fill="#b84a27">沉淀 90+ 锚点</text>
+
+  <!-- Bottom Engines (y=286, h=124) -->
+  <!-- Engine 1: Critic -->
+  <g>
+    <rect x="28" y="286" width="376" height="124" rx="10" fill="#f3f1ec" stroke="#d8d2c6" stroke-width="1.2" />
+    <text x="44" y="312" font-size="13.5" font-weight="700" fill="#1c1917">Agent 动态交互审查引擎</text>
+    <text x="44" y="336" font-size="12" fill="#44403c">• 独立上下文（Fresh-Context），防止自审放水</text>
+    <text x="44" y="357" font-size="12" fill="#44403c">• 交互探针：实测点击步数、回退与视口遮挡</text>
+    <text x="44" y="378" font-size="12" fill="#44403c">• 单变量 Pass + Pairwise 对比，替代绝对打分</text>
+    <text x="44" y="400" font-size="11.5" font-weight="600" fill="#2f5278">把主观感受转译为客观交互证据</text>
+  </g>
+
+  <!-- Contract -> Critic Standard Arrow -->
+  <line x1="436" y1="348" x2="408" y2="348" stroke="#2e6b52" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arr-sage)" />
+
+  <!-- Engine 2: Contract -->
+  <g>
+    <rect x="436" y="286" width="376" height="124" rx="10" fill="#f3f1ec" stroke="#d8d2c6" stroke-width="1.2" />
+    <text x="452" y="312" font-size="13.5" font-weight="700" fill="#1c1917">对抗熵增：设计契约与回归门禁</text>
+    <text x="452" y="336" font-size="12" fill="#44403c">• 结构预算：限定导航项数、视觉焦点与路径步数</text>
+    <text x="452" y="357" font-size="12" fill="#44403c">• 基线快照：锚定已通过评审的页面与风格基准</text>
+    <text x="452" y="378" font-size="12" fill="#44403c">• 增量回归：新增页面先过门禁，阻断 LLM 退化</text>
+    <text x="452" y="400" font-size="11.5" font-weight="600" fill="#2e6b52">将每轮共识固化为持久资产，持续熵减</text>
+  </g>
+</svg>
