@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 436" width="840" height="436" role="img" aria-label="AI Design Harness Core Loop Architecture">
+  <defs>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+    <marker id="arr-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#78716c" />
+    </marker>
+    <marker id="arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#b84a27" />
+    </marker>
+    <marker id="arr-sage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#2e6b52" />
+    </marker>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect x="0.5" y="0.5" width="839" height="435" rx="14" fill="#faf9f6" stroke="#e5e0d5" stroke-width="1" />
+
+  <!-- Header -->
+  <text x="28" y="34" font-size="14" font-weight="700" fill="#1c1917">AI Design Harness — Core Loop</text>
+  <text x="812" y="34" text-anchor="end" font-size="12" fill="#78716c">Variable Isolation · Interactive Review · Entropy Reduction</text>
+  <line x1="28" y1="48" x2="812" y2="48" stroke="#e7e2d8" stroke-width="1" />
+
+  <!-- Top Band Labels -->
+  <rect x="28" y="64" width="566" height="26" rx="6" fill="#f2efe9" stroke="#ddd7cb" stroke-width="1" stroke-dasharray="4 3" />
+  <text x="311" y="81" text-anchor="middle" font-size="12" font-weight="600" fill="#57534e">0 → 75: AI + Harness Automated Floor &amp; Entropy Reduction</text>
+
+  <rect x="614" y="64" width="198" height="26" rx="6" fill="#f9ebe5" stroke="#d98a6c" stroke-width="1" />
+  <text x="713" y="81" text-anchor="middle" font-size="12" font-weight="600" fill="#b84a27">75 → 90+: Human Taste</text>
+
+  <!-- Stage 1 -->
+  <g>
+    <rect x="28" y="104" width="172" height="126" rx="10" fill="#ffffff" stroke="#dfd9ce" stroke-width="1.2" />
+    <rect x="28" y="104" width="172" height="4" rx="2" fill="#2f5278" />
+    <text x="42" y="130" font-size="13" font-weight="700" fill="#1c1917">01 Structure</text>
+    <text x="42" y="154" font-size="11.5" fill="#57534e">Interactive Lo-Fi + real data</text>
+    <text x="42" y="174" font-size="11.5" fill="#57534e">Hierarchy &amp; task flow only</text>
+    <text x="42" y="194" font-size="11.5" fill="#57534e">No premature polish</text>
+    <text x="42" y="218" font-size="11" font-weight="600" fill="#2f5278">Isolate · IA &amp; Flow</text>
+  </g>
+
+  <line x1="200" y1="167" x2="221" y2="167" stroke="#78716c" stroke-width="1.5" marker-end="url(#arr-gray)" />
+
+  <!-- Stage 2 -->
+  <g>
+    <rect x="225" y="104" width="172" height="126" rx="10" fill="#ffffff" stroke="#dfd9ce" stroke-width="1.2" />
+    <rect x="225" y="104" width="172" height="4" rx="2" fill="#996515" />
+    <text x="239" y="130" font-size="13" font-weight="700" fill="#1c1917">02 Visual Direction</text>
+    <text x="239" y="154" font-size="11.5" fill="#57534e">Key screens &amp; style tiles</text>
+    <text x="239" y="174" font-size="11.5" fill="#57534e">Type, rhythm &amp; mood only</text>
+    <text x="239" y="194" font-size="11.5" fill="#57534e">Eliminate AI slop</text>
+    <text x="239" y="218" font-size="11" font-weight="600" fill="#996515">Isolate · Aesthetic Tone</text>
+  </g>
+
+  <line x1="397" y1="167" x2="418" y2="167" stroke="#78716c" stroke-width="1.5" marker-end="url(#arr-gray)" />
+
+  <!-- Stage 3 -->
+  <g>
+    <rect x="422" y="104" width="172" height="126" rx="10" fill="#ffffff" stroke="#dfd9ce" stroke-width="1.2" />
+    <rect x="422" y="104" width="172" height="4" rx="2" fill="#2e6b52" />
+    <text x="436" y="130" font-size="13" font-weight="700" fill="#1c1917">03 System Delivery</text>
+    <text x="436" y="154" font-size="11.5" fill="#57534e">Tokens + component list</text>
+    <text x="436" y="174" font-size="11.5" fill="#57534e">Composition &amp; anti-patterns</text>
+    <text x="436" y="194" font-size="11.5" fill="#57534e">Controlled escape hatch</text>
+    <text x="436" y="218" font-size="11" font-weight="600" fill="#2e6b52">3-Layer Constraints</text>
+  </g>
+
+  <line x1="594" y1="167" x2="610" y2="167" stroke="#b84a27" stroke-width="1.8" marker-end="url(#arr-accent)" />
+
+  <!-- Stage 4 -->
+  <g>
+    <rect x="614" y="104" width="198" height="126" rx="10" fill="#ffffff" stroke="#b84a27" stroke-width="1.6" />
+    <rect x="614" y="104" width="198" height="4" rx="2" fill="#b84a27" />
+    <text x="628" y="130" font-size="13" font-weight="700" fill="#1c1917">04 Human Judgment</text>
+    <text x="628" y="154" font-size="11.5" fill="#57534e">Focused review per variable</text>
+    <text x="628" y="174" font-size="11.5" fill="#57534e">Intuition for tension &amp; pace</text>
+    <text x="628" y="194" font-size="11.5" fill="#57534e">Break component ceiling</text>
+    <text x="628" y="218" font-size="11" font-weight="600" fill="#b84a27">High Leverage · 90+ Anchor</text>
+  </g>
+
+  <!-- Middle Connectors -->
+  <path d="M 114 230 L 114 252 L 465 252 L 465 230" fill="none" stroke="#c8c1b4" stroke-width="1.2" stroke-dasharray="4 3" />
+  <line x1="311" y1="230" x2="311" y2="252" stroke="#c8c1b4" stroke-width="1.2" stroke-dasharray="4 3" />
+  <line x1="216" y1="252" x2="216" y2="282" stroke="#78716c" stroke-width="1.5" marker-start="url(#arr-gray)" marker-end="url(#arr-gray)" />
+  <rect x="136" y="256" width="160" height="20" rx="4" fill="#faf9f6" />
+  <text x="216" y="270" text-anchor="middle" font-size="11.5" fill="#57534e">Live Interactive Probes</text>
+
+  <line x1="538" y1="286" x2="538" y2="234" stroke="#2e6b52" stroke-width="1.6" marker-end="url(#arr-sage)" />
+  <rect x="478" y="249" width="120" height="20" rx="4" fill="#faf9f6" />
+  <text x="538" y="263" text-anchor="middle" font-size="11.5" font-weight="600" fill="#2e6b52">Regression Gate</text>
+
+  <line x1="713" y1="230" x2="713" y2="282" stroke="#b84a27" stroke-width="1.6" marker-end="url(#arr-accent)" />
+  <rect x="653" y="249" width="120" height="20" rx="4" fill="#faf9f6" />
+  <text x="713" y="263" text-anchor="middle" font-size="11.5" font-weight="600" fill="#b84a27">Lock 90+ Anchor</text>
+
+  <!-- Engine 1: Critic -->
+  <g>
+    <rect x="28" y="286" width="376" height="124" rx="10" fill="#f3f1ec" stroke="#d8d2c6" stroke-width="1.2" />
+    <text x="44" y="312" font-size="13" font-weight="700" fill="#1c1917">Agent Interactive Critic (Fresh-Context)</text>
+    <text x="44" y="336" font-size="11.5" fill="#44403c">• Fresh context per review to prevent self-approval</text>
+    <text x="44" y="357" font-size="11.5" fill="#44403c">• Interactive probes: real clicks, backtracks &amp; clipping</text>
+    <text x="44" y="378" font-size="11.5" fill="#44403c">• Single-variable passes + pairwise vs. baseline</text>
+    <text x="44" y="400" font-size="11" font-weight="600" fill="#2f5278">Turns subjective critique into objective evidence</text>
+  </g>
+
+  <line x1="436" y1="348" x2="408" y2="348" stroke="#2e6b52" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arr-sage)" />
+
+  <!-- Engine 2: Contract -->
+  <g>
+    <rect x="436" y="286" width="376" height="124" rx="10" fill="#f3f1ec" stroke="#d8d2c6" stroke-width="1.2" />
+    <text x="452" y="312" font-size="13" font-weight="700" fill="#1c1917">Anti-Entropy: Design Contract &amp; Gate</text>
+    <text x="452" y="336" font-size="11.5" fill="#44403c">• Structural budgets: nav items, focal points, max steps</text>
+    <text x="452" y="357" font-size="11.5" fill="#44403c">• Baseline snapshots: lock approved screens &amp; anchors</text>
+    <text x="452" y="378" font-size="11.5" fill="#44403c">• Regression checks on every new page or feature</text>
+    <text x="452" y="400" font-size="11" font-weight="600" fill="#2e6b52">Persists human consensus to stop LLM drift</text>
+  </g>
+</svg>

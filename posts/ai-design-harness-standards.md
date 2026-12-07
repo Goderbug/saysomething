@@ -1,6 +1,6 @@
 # 当 AI 秒出高保真，我们该如何重构设计标准？
 
-> 2026-12-06 · `Design Harness` · `交互审查`
+> 2026-12-06 · `Design Harness` · `交互审查` · [English Version](./ai-design-harness-standards.en.md)
 
 现在几乎已经没有人手画低保真线框图了。
 
